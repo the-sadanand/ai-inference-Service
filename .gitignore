@@ -34,5 +34,5 @@ env/
 
 # Model artifacts (large binary files — regenerate with train_model.py)
 # Comment out if you want to commit small models to the repo
-# models/*.joblib
-# models/*.pkl
+models/*.joblib
+models/*.pkl
